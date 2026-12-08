@@ -4,3 +4,4 @@ def sum_positive(numbers):
         if n > 0:
             s = s + n
     return s
+"""Сумма строго положительных чисел (ноль не входит)."""
